@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+riwayat_kalkulator.txt
+.vscode/
+.idea/
+.DS_Store
