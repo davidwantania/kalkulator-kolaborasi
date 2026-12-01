@@ -5,7 +5,7 @@ Branch        : fitur/validasi-input
 """
 import math
 
-
+#Meminta angkka sampai input Valid
 def minta_angka(pesan):
     """Meminta angka dari pengguna sampai input valid.
 
